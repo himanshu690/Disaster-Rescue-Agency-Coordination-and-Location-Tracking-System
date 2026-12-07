@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DisasterResponse.Api/DisasterResponse.Api.csproj" />
+  <Project Path="DisasterResponse.Tests/DisasterResponse.Tests.csproj" />
+</Solution>
